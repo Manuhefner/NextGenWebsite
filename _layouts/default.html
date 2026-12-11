@@ -12,9 +12,6 @@
 
     {% include footer.html %}
 
-    <script>
-        const observer=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible')}})},{threshold:0.1});
-        document.querySelectorAll('.animate, .metric-box, .vision-item, .news-card, .contact-grid').forEach(element=>{observer.observe(element)});
-    </script>
+    <script src="/assets/nexa.js" defer></script>
 </body>
 </html>

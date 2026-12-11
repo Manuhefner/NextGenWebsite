@@ -1,14 +1,18 @@
 <header>
-    <nav class="container">
-        <a href="/index.html"><img src="/images/nextgen banner logo.png" alt="NextGen AI Technology Logo" class="logo"></a>
-        <ul>
-            <li><a href="/index.html" {% if page.url == "/index.html" %}class="active"{% endif %}>Home</a></li>
-            <li><a href="/portfolio.html" {% if page.url contains '/portfolio' or page.url contains '-ai' or page.url contains 'assist' or page.url contains 'link' or page.url contains 'timeline' or page.url contains 'studio' or page.url contains 'genius' or page.url contains 'agents' or page.url contains 'inspector' %}class="active"{% endif %}>Technology & Portfolio</a></li>
-            <li><a href="/about.html" {% if page.url == "/about.html" %}class="active"{% endif %}>About Us</a></li>
-            <li><a href="/investors.html" {% if page.url == "/investors.html" %}class="active"{% endif %}>Investors</a></li>
-            <li><a href="/news.html" {% if page.url == "/news.html" %}class="active"{% endif %}>News</a></li>
-            <li><a href="/contact.html" {% if page.url == "/contact.html" %}class="active"{% endif %}>Contact</a></li>
-        </ul>
-    </nav>
+    <div class="bar">
+        <a class="brand" href="/" aria-label="NextGen AI Technology, home">
+            <svg width="34" height="22" viewBox="0 0 40 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M16 22A4 4 0 0 1 24 22"/><path d="M12 22A8 8 0 0 1 28 22" stroke-dasharray="10 3 20"/><path d="M8 22A12 12 0 0 1 32 22" stroke-dasharray="14 4 22"/><path d="M4 22A16 16 0 0 1 36 22" stroke-dasharray="26 4 20"/><path d="M0 22A20 20 0 0 1 40 22" stroke-dasharray="20 5 40"/></svg>
+            <span>NextGen<b>AI</b></span>
+        </a>
+        <nav id="nav">
+            <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+            <ul id="links">
+                <li><a href="/#top">Nexa</a></li>
+                <li><a href="/#ecosystem">Her ecosystem</a></li>
+                <li><a href="/#agents">Her agents</a></li>
+                <li><a href="/#founder">The architect</a></li>
+                <li><a href="/#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
-
